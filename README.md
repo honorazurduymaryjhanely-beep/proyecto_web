@@ -3,7 +3,7 @@
 Breve descripción de lo que hace tu proyecto.
 ## Requisitos
 - Python 3.10+
-- Django 5.2.10
+- Django 5.2.10g
 ## Instalación
 1. Clonar el repositorio:
 ```bash
